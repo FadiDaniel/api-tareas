@@ -1,4 +1,4 @@
-# 📋 API de Gestión de Tareas - Daniel Bastidas
+# 📋 API de Gestión de Tareas
 
 [![Java](https://img.shields.io/badge/Java-21-blue?style=flat-square&logo=java)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0.5-green?style=flat-square&logo=spring)](https://spring.io/projects/spring-boot)
